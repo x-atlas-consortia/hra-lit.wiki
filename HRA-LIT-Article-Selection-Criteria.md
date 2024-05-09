@@ -3,10 +3,10 @@ A major goal of this project is to formalize the selection criteria used to iden
 ## Broad Criteria
 The HRA Lit knowledge graph 
 1. All PubMed scholarly articles that are:
-  * indexed between Jan 1, 2014 and April 30, 2024.
-  * are associated with a MeSH Descriptor associated with 34 organ, tissue, or cell included in the Human Reference Atlas.
+    * indexed between Jan 1, 2014 and April 30, 2024.
+    * are associated with a MeSH Descriptor associated with 34 organ, tissue, or cell included in the Human Reference Atlas.
 2. Scholarly articles produced and referenced by the HRA
-  * identify papers published and cited by the HRA project.
+    * identify papers published and cited by the HRA project.
 
 ### Identifying MeSH Descriptors
 
