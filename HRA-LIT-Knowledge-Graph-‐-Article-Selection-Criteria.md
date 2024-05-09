@@ -10,7 +10,7 @@ The HRA Lit knowledge graph will include:
     * published between January 1, 2010 and April 30, 2024.
     * indexed with a MeSH Descriptor associated with any of the 34 organs, anatomical structures, tissues, or cell types included in the Human Reference Atlas.
 2. Scholarly articles produced and referenced by the HRA
-    * identify papers published and cited by the HRA project.
+    * this will include all scholarly articles and books published and cited by the HRA project.
 
 ### Identifying MeSH Descriptors
 
