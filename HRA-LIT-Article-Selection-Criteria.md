@@ -6,6 +6,8 @@ The HRA Lit knowledge graph all PubMed scholarly articles that are:
 * are associated with a MeSH Descriptor associated with 34 organ, tissue, or cell included in the Human Reference Atlas.
 
 #### Identifying MeSH Descriptors
+
+##### Anatomical Structures
 The HRA Lit knowledge graph leverages the [MeSH RDF Graph](https://id.nlm.nih.gov/mesh/query) to query the MeSH Heading Tree, which represents subject headings the complex tree hierarchy as an RDF graph. MeSH descriptors are organized in a [hierarchical tree](https://meshb.nlm.nih.gov/treeView) across 13 major biomedical subject areas (e.g., anatomy, organisms, diseases, and chemicals and drugs). 
 
 Team members reviewed the MeSH Descriptors from the Anatomy branch to identify subject headings related to the 34 organs and tissues incorporated in the HRA. After discussion with [EQ, BH, MG], the team determined that many of the system level subject headings (e.g., nervous system or respiratory system) children many of organs, anatomical structures, tissues and cell types found in the HRA. 
@@ -28,6 +30,8 @@ Team members reviewed the MeSH Descriptors from the Anatomy branch to identify s
 * Adipose
 
 Relevant subject heading descriptor were added to a SPARQL query, which leverages the tree nature of MeSH RDF graph to select identifiers for relevant descriptors and its children nodes. These following anatomical systems and group-level MeSH descriptors were not included in the SPARQL query: Endocrine System, Integumentary System, Stomatognathic System, Sense Organs, Embryonic Structures; however, some of their child descriptors are included based on the inclusion of special cases.
+
+Secondary 
 
 ### SPARQL Query
 * [HRA-Lit MeSH Anatomy Descriptors (RQ)](https://github.com/x-atlas-consortia/hra-lit/blob/sql-datamodeling/queries/ad-hoc/mesh_anatomy_set.rq)
