@@ -13,7 +13,7 @@ The HRA Lit knowledge graph
 #### Anatomical Structures Set
 The HRA Lit knowledge graph leverages the [MeSH RDF Graph](https://id.nlm.nih.gov/mesh/query) to query the MeSH Heading Tree, which represents subject headings the complex tree hierarchy as an RDF graph. MeSH descriptors are organized in a [hierarchical tree](https://meshb.nlm.nih.gov/treeView) across 13 major biomedical subject areas (e.g., anatomy, organisms, diseases, and chemicals and drugs). 
 
-Team members reviewed the MeSH descriptors from the Anatomy branch to identify subject headings related to the 34 organs and tissues incorporated in the HRA. After discussion with [EQ, BH, MG], the team determined that many of the system level subject headings (e.g., nervous system or respiratory system) children many of organs, anatomical structures, tissues and cell types found in the HRA. 
+Team members reviewed the MeSH descriptors from the Anatomy branch to identify subject headings related to the 34 organs and tissues incorporated in the HRA. After discussion [with EQ, BH, MG], the team decided the best course of action is to use system level subject headings (e.g., nervous system or respiratory system) to identify relevant children descriptors for organs, anatomical structures, tissues and cell types found in the HRA.
 
 ##### Anatomical Systems
 * Musculoskeletal System, which includes the knee joint, spine, & patella
