@@ -1,4 +1,4 @@
-A major goals of this project is to formalize the selection criteria used to identify scholarly articles relevant the Human Reference Atlas (HRA) project from a local copy of the [PubMed](https://pubmed.ncbi.nlm.nih.gov/). Data for select articles will be processed for incorporation into the HRA Lit (v0.6.0) knowledge graph, building on the work of Yongxin Kong's [HRA Lit (v0.5) dataset](https://github.com/cns-iu/hra-literature).
+A major goal of this project is to formalize the selection criteria used to identify scholarly articles relevant the Human Reference Atlas (HRA) project from a local copy of the [PubMed](https://pubmed.ncbi.nlm.nih.gov/). Data for select articles will be processed for incorporation into the HRA Lit (v0.6.0) knowledge graph, building on the work of Yongxin Kong's [HRA Lit (v0.5) dataset](https://github.com/cns-iu/hra-literature).
 
 #### Broad Criteria
 The HRA Lit knowledge graph all PubMed scholarly articles that are:
@@ -8,7 +8,26 @@ The HRA Lit knowledge graph all PubMed scholarly articles that are:
 #### Identifying MeSH Descriptors
 The HRA Lit knowledge graph leverages the [MeSH RDF Graph](https://id.nlm.nih.gov/mesh/query) to query the MeSH Heading Tree, which represents subject headings the complex tree hierarchy as an RDF graph. MeSH descriptors are organized in a [hierarchical tree](https://meshb.nlm.nih.gov/treeView) across 13 major biomedical subject areas (e.g., anatomy, organisms, diseases, and chemicals and drugs). 
 
+Team members reviewed the MeSH Descriptors from the Anatomy branch to identify subject headings related to the 34 organs and tissues incorporated in the HRA. After discussion with [EQ, BH, MG], the team determined that many of the system level subject headings (e.g., nervous system or respiratory system) children many of organs, anatomical structures, tissues and cell types found in the HRA. 
 
+##### Anatomical Systems and Children Descriptors
+* Musculoskeletal System
+* Digestive System
+* Respiratory System
+* Urogenital System
+* Cardiovascular System
+* Nervous System
+* Hemic and Immune Systems
+
+##### Special Cases
+* Eye
+* Skin
+* Breast
+* Placenta
+* Adrenal Gland
+* Adipose
+
+Relevant subject heading descriptor were added to a SPARQL query, which leverages the tree nature of MeSH RDF graph to select identifiers for relevant descriptors and its children nodes. These following anatomical systems and group-level MeSH descriptors were not included in the SPARQL query: Endocrine System, Integumentary System, Stomatognathic System, Sense Organs, Embryonic Structures; however, some of their child descriptors are included based on the inclusion of special cases.
 
 ### SPARQL Query
 * [HRA-Lit MeSH Anatomy Descriptors (RQ)](https://github.com/x-atlas-consortia/hra-lit/blob/sql-datamodeling/queries/ad-hoc/mesh_anatomy_set.rq)
@@ -17,3 +36,6 @@ The HRA Lit knowledge graph leverages the [MeSH RDF Graph](https://id.nlm.nih.go
 ### Data
 * [HRA-Lit MeSH Anatomy Descriptors (CSV)](https://github.com/x-atlas-consortia/hra-lit/blob/sql-datamodeling/output-data/v0.6.0/reports/ad-hoc/mesh_anatomy_set_v0.2.csv)
 * [HRA-Lit MeSH Methods Descriptors (CSV)](https://github.com/x-atlas-consortia/hra-lit/blob/sql-datamodeling/output-data/v0.6.0/reports/ad-hoc/mesh_method_set_v0.2.csv)
+
+***
+
