@@ -1,3 +1,5 @@
+Author: Michael Ginda 
+
 A major goal of this project is to formalize the selection criteria used to identify scholarly articles relevant the Human Reference Atlas (HRA) project from a local copy of the [PubMed](https://pubmed.ncbi.nlm.nih.gov/). Data for select articles will be processed for incorporation into the HRA Lit (v0.6.0) knowledge graph, building on the work of Yongxin Kong's [HRA Lit (v0.5) dataset](https://github.com/cns-iu/hra-literature).
 
 ## Broad Criteria
