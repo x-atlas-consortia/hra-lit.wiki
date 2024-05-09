@@ -4,7 +4,7 @@ A major goal of this project is to formalize the selection criteria used to iden
 The HRA Lit knowledge graph 
 1. All PubMed scholarly articles that are:
     * indexed between Jan 1, 2010 and April 30, 2024.
-    * are associated with a MeSH Descriptor associated with 34 organ, tissue, or cell included in the Human Reference Atlas.
+    * indexed with a MeSH Descriptor associated with 34 organs, anatomical structures, tissues, or cell types included in the Human Reference Atlas.
 2. Scholarly articles produced and referenced by the HRA
     * identify papers published and cited by the HRA project.
 
@@ -15,7 +15,7 @@ The HRA Lit knowledge graph leverages the [MeSH RDF Graph](https://id.nlm.nih.go
 
 Team members reviewed the MeSH descriptors from the Anatomy branch to identify subject headings related to the 34 organs and tissues incorporated in the HRA. After discussion with [EQ, BH, MG], the team determined that many of the system level subject headings (e.g., nervous system or respiratory system) children many of organs, anatomical structures, tissues and cell types found in the HRA. 
 
-##### Anatomical Systems and Children Descriptors
+##### Anatomical Systems
 * Musculoskeletal System
 * Digestive System
 * Respiratory System
