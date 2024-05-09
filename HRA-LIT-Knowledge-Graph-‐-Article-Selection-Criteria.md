@@ -48,3 +48,5 @@ A secondary set of MeSH descriptors was also collected to identify all scholarly
 * [HRA-Lit MeSH Methods Descriptors (CSV)](https://github.com/x-atlas-consortia/hra-lit/blob/sql-datamodeling/output-data/v0.6.0/reports/ad-hoc/mesh_method_set_v0.2.csv)
 
 ***
+## Impact on HRA Lit Knowledge Graph Article Set
+
