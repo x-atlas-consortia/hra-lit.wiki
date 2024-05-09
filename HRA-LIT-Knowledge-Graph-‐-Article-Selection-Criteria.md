@@ -50,3 +50,16 @@ A secondary set of MeSH descriptors was also collected to identify all scholarly
 ***
 ## Impact on HRA Lit Knowledge Graph Article Set
 
+### Anatomy MeSH Descriptors
+
+| Dates | Articles (#) |
+|-----------|-----------|
+| 2010-2024 | 2,198,334 |
+| 2014-2024 | 1,667,880 |
+
+### Anatomy - Inner Join - Methods MeSH Descriptors
+
+| Dates | Articles (#) |
+|-----------|-----------|
+| 2010-2024 | 22,189 |
+| 2014-2024 | 18,958 |
