@@ -16,20 +16,13 @@ The HRA Lit knowledge graph leverages the [MeSH RDF Graph](https://id.nlm.nih.go
 Team members reviewed the MeSH descriptors from the Anatomy branch to identify subject headings related to the 34 organs and tissues incorporated in the HRA. After discussion with [EQ, BH, MG], the team determined that many of the system level subject headings (e.g., nervous system or respiratory system) children many of organs, anatomical structures, tissues and cell types found in the HRA. 
 
 ##### Anatomical Systems
-* Musculoskeletal System
-    * Includes the knee joint, spine, & patella
-* Digestive System
-    * Includes the liver, small intestine, large intestine, esophagus, & pancreas.
-* Respiratory System
-    * Includes the lung, bronchi, trachea, & larynx.
-* Urogenital System
-    * Includes the kidney, bladder, ureter, uterus, fallopian tubes & prostate.
-* Cardiovascular System
-    * Includes heart, & blood vasculature
-* Nervous System
-    * Includes the brain, spinal cord, & nervous cells.
-* Hemic and Immune Systems
-    * Includes bone marrow, lymph nodes, palatine tonsil, blood & immune system cells
+* Musculoskeletal System, which includes the knee joint, spine, & patella
+* Digestive System, which includes the liver, small intestine, large intestine, esophagus, & pancreas.
+* Respiratory System, which includes the lung, bronchi, trachea, & larynx.
+* Urogenital System, which includes the kidney, bladder, ureter, uterus, fallopian tubes & prostate.
+* Cardiovascular System, which includes the heart, & blood vasculature
+* Nervous System, which includes the brain, spinal cord, & nervous cells.
+* Hemic and Immune Systems, which includes bone marrow, lymph nodes, palatine tonsil, blood & immune system cells
 
 ##### Special Cases
 * Eye
