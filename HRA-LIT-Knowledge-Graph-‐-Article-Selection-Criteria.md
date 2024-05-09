@@ -2,20 +2,21 @@ Author: [Michael Ginda](https://github.com/mginda)
 
 Last Edited: 2024-05-09
 
+## Inclusion Criteria for Articles
+
 A major goal of this project is to formalize the selection criteria used to identify scholarly articles relevant the Human Reference Atlas (HRA) project from a local copy of the [PubMed](https://pubmed.ncbi.nlm.nih.gov/). Data for select articles will be processed for incorporation into the HRA Lit (v0.6.0) knowledge graph, building on the work of Yongxin Kong's [HRA Lit (v0.5) dataset](https://github.com/cns-iu/hra-literature).
 
-## Broad Criteria
-The HRA Lit knowledge graph will include:
+The HRA Lit knowledge graph incorporate data related to:
 1. All PubMed scholarly articles that are:
     * published between January 1, 2010 and April 30, 2024.
-    * indexed with a MeSH Descriptor associated with any of the 34 organs, anatomical structures, tissues, or cell types included in the Human Reference Atlas.
-2. Scholarly articles produced and referenced by the HRA
+    * indexed with a MeSH descriptor associated with any of the 34 organs, anatomical structures, tissues, or cell types included in the Human Reference Atlas.
+2. Scholarly articles produced and referenced by the HRA collaborators.
     * this will include all scholarly articles and books published and cited by the HRA project.
 
 ### Identifying MeSH Descriptors
 
 #### Anatomical Structures Set
-The HRA Lit knowledge graph leverages the [MeSH RDF Graph](https://id.nlm.nih.gov/mesh/query) to query the MeSH Heading Tree, which represents subject headings the complex tree hierarchy as an RDF graph. MeSH descriptors are organized in a [hierarchical tree](https://meshb.nlm.nih.gov/treeView) across 13 major biomedical subject areas (e.g., anatomy, organisms, diseases, and chemicals and drugs). 
+The HRA Lit knowledge graph leverages the [MeSH RDF Graph](https://id.nlm.nih.gov/mesh/query) to query the MeSH Heading Tree, which represents subject headings the complex tree hierarchy as an RDF graph. MeSH descriptors are organized in a [hierarchical tree](https://meshb.nlm.nih.gov/treeView) across 13 major biomedical subject areas (e.g., anatomy, organisms, diseases, and chemicals and drugs).
 
 Team members reviewed the MeSH descriptors from the Anatomy branch to identify subject headings related to the 34 organs and tissues incorporated in the HRA. After discussion [with EQ, BH, MG], the team decided the best course of action is to use system level subject headings (e.g., nervous system or respiratory system) to identify relevant children descriptors for organs, anatomical structures, tissues and cell types found in the HRA.
 
@@ -52,7 +53,7 @@ A secondary set of MeSH descriptors was also collected to identify all scholarly
 * [HRA-Lit MeSH Methods Descriptors (CSV)](https://github.com/x-atlas-consortia/hra-lit/blob/sql-datamodeling/output-data/v0.6.0/reports/ad-hoc/mesh_method_set_v0.2.csv)
 
 ***
-## Impact on HRA Lit Knowledge Graph Article Set
+## Impact on MeSH Descriptors on HRA Lit Knowledge Graph Article Set
 
 ### Anatomy MeSH Descriptors
 
