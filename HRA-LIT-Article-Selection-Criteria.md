@@ -10,10 +10,10 @@ The HRA Lit knowledge graph
 
 ### Identifying MeSH Descriptors
 
-#### Anatomical Structures
+#### Anatomical Structures Set
 The HRA Lit knowledge graph leverages the [MeSH RDF Graph](https://id.nlm.nih.gov/mesh/query) to query the MeSH Heading Tree, which represents subject headings the complex tree hierarchy as an RDF graph. MeSH descriptors are organized in a [hierarchical tree](https://meshb.nlm.nih.gov/treeView) across 13 major biomedical subject areas (e.g., anatomy, organisms, diseases, and chemicals and drugs). 
 
-Team members reviewed the MeSH Descriptors from the Anatomy branch to identify subject headings related to the 34 organs and tissues incorporated in the HRA. After discussion with [EQ, BH, MG], the team determined that many of the system level subject headings (e.g., nervous system or respiratory system) children many of organs, anatomical structures, tissues and cell types found in the HRA. 
+Team members reviewed the MeSH descriptors from the Anatomy branch to identify subject headings related to the 34 organs and tissues incorporated in the HRA. After discussion with [EQ, BH, MG], the team determined that many of the system level subject headings (e.g., nervous system or respiratory system) children many of organs, anatomical structures, tissues and cell types found in the HRA. 
 
 ##### Anatomical Systems and Children Descriptors
 * Musculoskeletal System
@@ -32,9 +32,12 @@ Team members reviewed the MeSH Descriptors from the Anatomy branch to identify s
 * Adrenal Gland
 * Adipose
 
-Relevant subject heading descriptor were added to a SPARQL query, which leverages the tree nature of MeSH RDF graph to select identifiers for relevant descriptors and its children nodes. These following anatomical systems and group-level MeSH descriptors were not included in the SPARQL query: Endocrine System, Integumentary System, Stomatognathic System, Sense Organs, Embryonic Structures; however, some of their child descriptors are included based on the inclusion of special cases.
+Relevant subject heading descriptor were added to a SPARQL query, which leverages the tree nature of MeSH RDF graph to select identifiers for relevant descriptors and its children nodes. These following anatomical systems and group-level MeSH descriptors were not included in the SPARQL query: Endocrine System, Integumentary System, Stomatognathic System, Sense Organs, Embryonic Structures; however, some of their child descriptors are included based on the inclusion of special cases. 
 
-#### Special  
+There are currently 1,103 MeSH descriptors associated with human anatomical structures associated with the HRA Lit v0.6.0 knowledge graph, which can be reviewed in the linked data set.
+
+#### Analysis Methodologies Set
+A secondary set of MeSH descriptors was also collected to identify all scholarly articles associated with selected analytic methods used by research teams associated with the HRA. Some of the identified analysis methods include: single cell analysis, proteomics, and RNA-sequencing. There are currently 9 methodology MeSH descriptors identified in this query, which can be reviewed in the linked data set.
 
 ### SPARQL Query
 * [HRA-Lit MeSH Anatomy Descriptors (RQ)](https://github.com/x-atlas-consortia/hra-lit/blob/sql-datamodeling/queries/ad-hoc/mesh_anatomy_set.rq)
@@ -45,4 +48,3 @@ Relevant subject heading descriptor were added to a SPARQL query, which leverage
 * [HRA-Lit MeSH Methods Descriptors (CSV)](https://github.com/x-atlas-consortia/hra-lit/blob/sql-datamodeling/output-data/v0.6.0/reports/ad-hoc/mesh_method_set_v0.2.csv)
 
 ***
-
