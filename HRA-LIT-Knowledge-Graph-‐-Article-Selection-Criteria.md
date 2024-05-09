@@ -6,7 +6,7 @@ Last Edited: 2024-05-09
 
 A major goal of this project is to formalize the selection criteria used to identify scholarly works relevant the Human Reference Atlas (HRA) project from a local copy of the [PubMed](https://pubmed.ncbi.nlm.nih.gov/). Data for select articles will be processed for incorporation into the HRA Lit (v0.6.0) knowledge graph, which builds on the work of Yongxin Kong and Katy Börner's [HRA Lit (v0.5) dataset](https://github.com/cns-iu/hra-literature).
 
-The HRA Lit knowledge graph incorporate data related to:
+The HRA Lit knowledge graph will incorporate data related to:
 1. All PubMed scholarly articles that are:
     * published between January 1, 2010 and April 30, 2024.
     * indexed with a MeSH descriptor associated with any of the 34 organs, anatomical structures, tissues, or cell types included in the Human Reference Atlas.
