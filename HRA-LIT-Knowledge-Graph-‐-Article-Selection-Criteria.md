@@ -17,12 +17,19 @@ Team members reviewed the MeSH descriptors from the Anatomy branch to identify s
 
 ##### Anatomical Systems
 * Musculoskeletal System
+    * Includes the knee joint, spine, & patella
 * Digestive System
+    * Includes the liver, small intestine, large intestine, esophagus, & pancreas.
 * Respiratory System
+    * Includes the lung, bronchi, trachea, & larynx.
 * Urogenital System
+    * Includes the kidney, bladder, ureter, uterus, fallopian tubes & prostate.
 * Cardiovascular System
+    * Includes heart, & blood vasculature
 * Nervous System
+    * Includes the brain, spinal cord, & nervous cells.
 * Hemic and Immune Systems
+    * Includes bone marrow, lymph nodes, palatine tonsil, blood & immune system cells
 
 ##### Special Cases
 * Eye
