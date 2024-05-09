@@ -24,6 +24,8 @@ Team members reviewed the MeSH descriptors from the Anatomy branch to identify s
 * Nervous System, which includes the brain, spinal cord, & nervous cells.
 * Hemic and Immune Systems, which includes bone marrow, lymph nodes, palatine tonsil, blood & immune system cells
 
+Some anatomical systems and group-level MeSH descriptors were not included in the SPARQL query: Endocrine System, Integumentary System, Stomatognathic System, Sense Organs, Embryonic Structures; however, some of their child descriptors are included based on the inclusion of special cases.
+
 ##### Special Cases
 * Eye
 * Skin
@@ -32,9 +34,7 @@ Team members reviewed the MeSH descriptors from the Anatomy branch to identify s
 * Adrenal Gland
 * Adipose
 
-Relevant subject heading descriptor were added to a SPARQL query, which leverages the tree nature of MeSH RDF graph to select identifiers for relevant descriptors and its children nodes. These following anatomical systems and group-level MeSH descriptors were not included in the SPARQL query: Endocrine System, Integumentary System, Stomatognathic System, Sense Organs, Embryonic Structures; however, some of their child descriptors are included based on the inclusion of special cases. 
-
-There are currently 1,103 MeSH descriptors associated with human anatomical structures associated with the HRA Lit v0.6.0 knowledge graph, which can be reviewed in the linked data set.
+Relevant subject heading descriptor were added to a SPARQL UNION query. Each UNION statement leverages the tree structure of MeSH RDF graph to select identifiers data for each identified MeSH descriptor and its children nodes. There are currently 1,103 MeSH descriptors associated with human anatomical structures associated with the HRA Lit v0.6.0 knowledge graph, which can be reviewed in the linked data set. 
 
 #### Analysis Methodologies Set
 A secondary set of MeSH descriptors was also collected to identify all scholarly articles associated with selected analytic methods used by research teams associated with the HRA. Some of the identified analysis methods include: single cell analysis, proteomics, and RNA-sequencing. There are currently 9 methodology MeSH descriptors identified in this query, which can be reviewed in the linked data set.
