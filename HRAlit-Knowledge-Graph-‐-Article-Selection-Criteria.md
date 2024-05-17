@@ -4,9 +4,9 @@ Last Edited: 2024-05-09
 
 ## Inclusion Criteria for Scientific Literature
 
-A major goal of this project is to formalize the selection criteria used to identify scholarly works relevant the Human Reference Atlas (HRA) project from a local copy of the [PubMed](https://pubmed.ncbi.nlm.nih.gov/). Data for select articles will be processed for incorporation into the HRA Lit (v0.6.0) knowledge graph, which builds on the work of Yongxin Kong and Katy Börner's [HRA Lit (v0.5) dataset](https://github.com/cns-iu/hra-literature).
+A major goal of this project is to formalize the selection criteria used to identify scholarly works relevant the Human Reference Atlas (HRA) project from a local copy of the [PubMed](https://pubmed.ncbi.nlm.nih.gov/). Data for select articles will be processed for incorporation into the HRAlit (v0.6.0) knowledge graph, which builds on the work of Yongxin Kong and Katy Börner's [HRAlit (v0.5) dataset](https://github.com/cns-iu/hra-literature).
 
-The HRA Lit knowledge graph will incorporate data related to:
+The HRAlit knowledge graph will incorporate data related to:
 1. All PubMed scholarly articles that are:
     * published between January 1, 2010 and April 30, 2024.
     * indexed with a MeSH descriptor associated with any of the 34 organs, anatomical structures, tissues, or cell types included in the Human Reference Atlas.
@@ -16,7 +16,7 @@ The HRA Lit knowledge graph will incorporate data related to:
 ### Identifying MeSH Descriptors
 
 #### Anatomical Structures Set
-The HRA Lit knowledge graph leverages the [MeSH RDF Graph](https://id.nlm.nih.gov/mesh/query) to query the MeSH Heading Tree, which represents subject headings the complex tree hierarchy as an RDF graph. MeSH descriptors are organized in a [hierarchical tree](https://meshb.nlm.nih.gov/treeView) across 13 major biomedical subject areas (e.g., anatomy, organisms, diseases, and chemicals and drugs).
+The HRAlit knowledge graph leverages the [MeSH RDF Graph](https://id.nlm.nih.gov/mesh/query) to query the MeSH Heading Tree, which represents subject headings the complex tree hierarchy as an RDF graph. MeSH descriptors are organized in a [hierarchical tree](https://meshb.nlm.nih.gov/treeView) across 13 major biomedical subject areas (e.g., anatomy, organisms, diseases, and chemicals and drugs).
 
 Team members reviewed the MeSH descriptors from the Anatomy branch to identify subject headings related to the 34 organs and tissues incorporated in the HRA. After discussion [with EQ, BH, MG], the team decided the best course of action is to use system level subject headings (e.g., nervous system or respiratory system) to identify relevant children descriptors for organs, anatomical structures, tissues and cell types found in the HRA.
 
@@ -39,21 +39,21 @@ Some anatomical systems and group-level MeSH descriptors were not included in th
 * Adrenal Gland
 * Adipose
 
-Relevant subject heading descriptor were added to a SPARQL UNION query. Each UNION statement leverages the tree structure of MeSH RDF graph to select identifiers data for each identified MeSH descriptor and its children nodes. There are currently 1,103 MeSH descriptors associated with human anatomical structures associated with the HRA Lit v0.6.0 knowledge graph, which can be reviewed in the linked data set. 
+Relevant subject heading descriptor were added to a SPARQL UNION query. Each UNION statement leverages the tree structure of MeSH RDF graph to select identifiers data for each identified MeSH descriptor and its children nodes. There are currently 1,103 MeSH descriptors associated with human anatomical structures associated with the HRAlit v0.6.0 knowledge graph, which can be reviewed in the linked data set. 
 
 #### Analysis Methodologies Set
 A secondary set of MeSH descriptors was also collected to identify all scholarly articles associated with selected analytic methods used by research teams associated with the HRA. Some of the identified analysis methods include: single cell analysis, proteomics, and RNA-sequencing. There are currently 9 methodology MeSH descriptors identified in this query, which can be reviewed in the linked data set.
 
 ### SPARQL Query
-* [HRA-Lit MeSH Anatomy Descriptors (RQ)](https://github.com/x-atlas-consortia/hra-lit/blob/sql-datamodeling/queries/ad-hoc/mesh_anatomy_set.rq)
-* [HRA-Lit MeSH Method Descriptors (RQ)](https://github.com/x-atlas-consortia/hra-lit/blob/sql-datamodeling/queries/ad-hoc/mesh_anatomy_set.rq)
+* [HRAlit MeSH Anatomy Descriptors (RQ)](https://github.com/x-atlas-consortia/hra-lit/blob/sql-datamodeling/queries/ad-hoc/mesh_anatomy_set.rq)
+* [HRAlit MeSH Method Descriptors (RQ)](https://github.com/x-atlas-consortia/hra-lit/blob/sql-datamodeling/queries/ad-hoc/mesh_anatomy_set.rq)
 
 ### MeSH Descriptors Data
-* [HRA-Lit MeSH Anatomy Descriptors (CSV)](https://github.com/x-atlas-consortia/hra-lit/blob/sql-datamodeling/output-data/v0.6.0/reports/ad-hoc/mesh_anatomy_set_v0.2.csv)
+* [HRAlit MeSH Anatomy Descriptors (CSV)](https://github.com/x-atlas-consortia/hra-lit/blob/sql-datamodeling/output-data/v0.6.0/reports/ad-hoc/mesh_anatomy_set_v0.2.csv)
 * [HRA-Lit MeSH Methods Descriptors (CSV)](https://github.com/x-atlas-consortia/hra-lit/blob/sql-datamodeling/output-data/v0.6.0/reports/ad-hoc/mesh_method_set_v0.2.csv)
 
 ***
-## Impact on MeSH Descriptors on HRA Lit Knowledge Graph Article Set
+## Impact on MeSH Descriptors on HRAlit Knowledge Graph Article Set
 
 ### Articles Identified by Anatomy Descriptors
 
