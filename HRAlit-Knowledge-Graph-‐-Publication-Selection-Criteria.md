@@ -4,12 +4,12 @@ Last Edited: 2024-05-09
 
 ## Inclusion Criteria for Scientific Literature
 
-A major goal of this project is to formalize the selection criteria used to identify scholarly works relevant to the Human Reference Atlas (HRA) project from a local copy of the [PubMed](https://pubmed.ncbi.nlm.nih.gov/). Data for select articles will be processed for incorporation into the HRAlit (v0.6.0) knowledge graph, which builds on the work of Yongxin Kong and Katy Börner's [HRAlit (v0.5) dataset](https://github.com/cns-iu/hra-literature).
+A major goal of this project is to fine-tune the selection criteria used to identify publications that can provide scholarly evidence for the correctness of the Digital Object entities and relations covered in the Human Reference Atlas (HRA) from a local copy of [PubMed](https://pubmed.ncbi.nlm.nih.gov/)., see prior work at (cite) and the [HRAlit (v0.5) database](https://github.com/cns-iu/hra-literature) that uses the 5th release (v1.4) of the HRA. Selected publications will be incorporated into the HRAlit (v0.6) knowledge graph, which uses the 7th release of the HRA-KG. 
 
 The HRAlit knowledge graph will incorporate data related to:
 1. All PubMed scholarly articles that are:
     * published between January 1, 2010 and April 30, 2024.
-    * indexed with a MeSH descriptor associated with any of the 34 organs, anatomical structures, tissues, or cell types included in the Human Reference Atlas.
+    * indexed with a MeSH descriptor associated with any of the 31 organs, anatomical structures, tissues, or cell types included in the Human Reference Atlas.
 2. Scholarly works produced and referenced by the HRA collaborators.
     * this will include all scholarly articles and books published and cited by the HRA project.
 
